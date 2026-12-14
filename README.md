@@ -233,23 +233,91 @@ vnpy.alpha模块的设计理念受到[Qlib](https://github.com/microsoft/qlib)�
 
 ## 安装步骤
 
-在[这里](https://github.com/vnpy/vnpy/releases)下载Release发布版本，解压后运行以下命令安装：
+### Windows：另一台电脑搭建本仓库开发环境
 
-**Windows**
+准备 **64 位 Python 3.13**（安装时勾选 Python Launcher）和 Git。最简单的方式是只下载部署脚本，然后在命令提示符（CMD）执行：
 
-```
+```bat
+mkdir D:\quant
+cd /d D:\quant
+curl -L https://raw.githubusercontent.com/superhigher/vnpy/dev/install.bat -o install.bat
 install.bat
 ```
 
+脚本会自动把 `dev` 分支 clone 到脚本旁的 `D:\quant\vnpy`，再创建仓库内 `.venv`，安装 CTP、CTA、回测、数据管理、只读投研和测试工具，并将当前源码以 editable 模式安装。安装结束后会运行导入检查及离线测试。**不要从另一台电脑复制 `.venv` 或 `vnpy-env`，应在新电脑上重新创建。**
+
+如果已经 clone 了仓库，直接运行仓库根目录的 `install.bat` 即可。脚本会先执行 `git pull --ff-only`，再转交最新脚本继续安装；遇到本地修改导致无法快进时会停止，不会自动 stash、reset 或覆盖本地代码。
+
+可选模式：
+
+```bat
+install.bat --alpha         :: 额外安装完整 Alpha 依赖（含 Torch，下载量较大）
+install.bat --skip-apps     :: 不安装 CTP/CTA 等交易应用，仅开发核心和投研模块
+install.bat --skip-git      :: 跳过 clone/pull，直接部署当前源码，适合本地开发
+install.bat --recreate      :: 删除并重建仓库内的 .venv，然后重新安装
+```
+
+可通过环境变量覆盖 clone 地址、分支和独立脚本时的目标目录：
+
+```bat
+set VNPY_REPO_URL=https://github.com/superhigher/vnpy.git
+set VNPY_BRANCH=dev
+set VNPY_SOURCE_DIR=D:\quant\vnpy
+install.bat
+```
+
+默认使用 `py -3.13`。如果 Python 已加入 PATH，也可以先指定解释器：
+
+```bat
+set VNPY_PYTHON=python
+install.bat
+```
+
+默认使用清华 PyPI 镜像和 VeighNa 二进制包源。需要使用官方源时：
+
+```bat
+set PIP_INDEX_URL=https://pypi.org/simple
+set PIP_EXTRA_INDEX_URL=https://pypi.vnpy.com
+install.bat
+```
+
+启动开发环境和 VeighNa Trader：
+
+```bat
+.venv\Scripts\activate.bat
+python examples\veighna_trader\run.py
+```
+
+日常更新代码、依赖并验证（脚本已包含 `git pull --ff-only`）：
+
+```bat
+install.bat
+python -m pytest tests\test_research.py -q
+```
+
+editable 安装后，对仓库内 Python 源码的修改会立即反映到该虚拟环境中，不需要每次重新安装。
+
+### 本地配置、数据和凭据
+
+- 脚本不会配置券商账户，也不会连接交易账户或调用 AI API。
+- 用户配置和默认 SQLite 数据通常位于 `%USERPROFILE%\.vntrader`，不属于仓库，需要时单独迁移。
+- CTP 配置、数据库配置和 Anthropic API Key 不要提交到 Git；在新电脑上通过应用配置或环境变量重新设置。
+- 如需迁移 AlphaLab/行情数据，应单独复制对应数据目录并核对数据权限，不要复制虚拟环境、缓存或日志。
+- 如果安装过程提示缺少 C++ 编译环境，先确认使用 64 位 Python 3.13 和最新 pip；仍需源码编译的包需要安装 Visual Studio Build Tools 的 C++ 工作负载。
+
+### 其他安装方式
+
+在[这里](https://github.com/vnpy/vnpy/releases)下载 Release 发布版本后：
+
 **Ubuntu**
 
-```
+```bash
 bash install.sh
 ```
 
 **Macos**
 
-```
+```bash
 bash install_osx.sh
 ```
 

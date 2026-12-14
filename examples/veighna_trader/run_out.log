@@ -1,0 +1,65 @@
+[WARNING] Ignore caches that are heterogeneous
+没有配置要使用的数据服务，请修改全局配置中的datafeed相关内容
+2026-08-13 10:18:15.083 | INFO | MainEngine | 连接登录 -> CTP
+2026-08-13 10:18:15.215 | INFO | CTP | 交易服务器连接成功
+2026-08-13 10:18:15.225 | INFO | CTP | 行情服务器连接成功
+2026-08-13 10:18:15.290 | INFO | CTP | 行情服务器登录成功
+2026-08-13 10:18:15.319 | INFO | CTP | 交易服务器授权验证成功
+2026-08-13 10:18:15.372 | INFO | CTP | 交易服务器登录成功
+2026-08-13 10:18:15.586 | INFO | CTP | 结算信息确认成功
+2026-08-13 10:18:21.342 | INFO | CTP | 合约信息查询成功
+2026-08-13 10:20:28.491 | INFO | CTP | 交易服务器连接断开，原因4097
+2026-08-13 10:20:34.482 | INFO | CTP | 行情服务器连接断开，原因4097
+2026-08-13 10:22:20.071 | INFO | MainEngine | 订阅行情 -> CTP：SubscribeRequest(symbol='SP jd2609&jd2610', exchange=<Exchange.DCE: 'DCE'>)
+2026-08-13 10:22:23.900 | INFO | MainEngine | 委托下单 -> CTP：OrderRequest(symbol='SP jd2609&jd2610', exchange=<Exchange.DCE: 'DCE'>, direction=<Direction.SHORT: '空'>, type=<OrderType.LIMIT: '限价'>, volume=1.0, price=0, offset=<Offset.CLOSE: '平'>, reference='ManualTrading')
+2026-08-13 10:22:23.901 | INFO | CTP | 委托请求发送失败，错误代码：-1
+2026-08-13 10:22:28.558 | INFO | MainEngine | 委托下单 -> CTP：OrderRequest(symbol='SP jd2609&jd2610', exchange=<Exchange.DCE: 'DCE'>, direction=<Direction.SHORT: '空'>, type=<OrderType.LIMIT: '限价'>, volume=1.0, price=0, offset=<Offset.CLOSE: '平'>, reference='ManualTrading')
+2026-08-13 10:22:28.558 | INFO | CTP | 委托请求发送失败，错误代码：-1
+2026-08-13 10:22:35.692 | INFO | MainEngine | 委托下单 -> CTP：OrderRequest(symbol='SP jd2609&jd2610', exchange=<Exchange.DCE: 'DCE'>, direction=<Direction.SHORT: '空'>, type=<OrderType.LIMIT: '限价'>, volume=1.0, price=0, offset=<Offset.CLOSE: '平'>, reference='ManualTrading')
+2026-08-13 10:22:35.693 | INFO | CTP | 委托请求发送失败，错误代码：-1
+2026-08-13 10:22:35.919 | INFO | MainEngine | 委托下单 -> CTP：OrderRequest(symbol='SP jd2609&jd2610', exchange=<Exchange.DCE: 'DCE'>, direction=<Direction.SHORT: '空'>, type=<OrderType.LIMIT: '限价'>, volume=1.0, price=0, offset=<Offset.CLOSE: '平'>, reference='ManualTrading')
+2026-08-13 10:22:35.920 | INFO | CTP | 委托请求发送失败，错误代码：-1
+2026-08-13 10:22:56.310 | INFO | CTP | 行情服务器连接成功
+2026-08-13 10:22:56.342 | INFO | CTP | 行情服务器登录成功
+2026-08-13 10:23:00.237 | INFO | CTP | 交易服务器连接成功
+2026-08-13 10:23:00.456 | INFO | CTP | 交易服务器授权验证成功
+2026-08-13 10:23:00.515 | INFO | CTP | 交易服务器登录成功
+2026-08-13 10:23:00.763 | INFO | CTP | 结算信息确认成功
+2026-08-13 10:23:07.455 | INFO | CTP | 合约信息查询成功
+2026-08-13 10:53:50.179 | INFO | CTP | 行情服务器连接断开，原因4097
+2026-08-13 10:53:50.536 | INFO | CTP | 交易服务器连接断开，原因4097
+2026-08-13 11:32:19.336 | INFO | CTP | 行情服务器连接成功
+2026-08-13 11:32:19.408 | INFO | CTP | 行情服务器登录成功
+2026-08-13 11:32:19.978 | INFO | CTP | 交易服务器连接成功
+2026-08-13 11:32:20.172 | INFO | CTP | 交易服务器授权验证成功
+2026-08-13 11:32:20.297 | INFO | CTP | 交易服务器登录成功
+2026-08-13 11:32:20.814 | INFO | CTP | 结算信息确认成功
+2026-08-13 11:32:28.478 | INFO | CTP | 合约信息查询成功
+2026-08-13 11:38:24.068 | INFO | CTP | 交易服务器连接断开，原因4097
+2026-08-13 11:38:27.946 | INFO | CTP | 行情服务器连接断开，原因4097
+2026-08-13 13:40:11.211 | INFO | CTP | 交易服务器连接成功
+2026-08-13 13:40:11.616 | INFO | CTP | 交易服务器授权验证成功
+2026-08-13 13:40:11.664 | INFO | CTP | 交易服务器登录成功
+2026-08-13 13:40:12.187 | INFO | CTP | 结算信息确认成功
+2026-08-13 13:40:14.458 | INFO | CTP | 行情服务器连接成功
+2026-08-13 13:40:14.488 | INFO | CTP | 行情服务器登录成功
+2026-08-13 13:40:50.073 | INFO | CTP | 合约信息查询成功
+2026-08-13 15:22:27.639 | INFO | CTP | 交易服务器连接断开，原因4097
+2026-08-13 15:22:37.326 | INFO | CTP | 行情服务器连接断开，原因4097
+2026-08-13 16:06:37.286 | INFO | CTP | 行情服务器连接成功
+2026-08-13 16:06:37.330 | INFO | CTP | 行情服务器登录成功
+2026-08-13 16:06:37.920 | INFO | CTP | 交易服务器连接断开，原因4097
+2026-08-13 16:06:39.754 | INFO | CTP | 交易服务器连接成功
+2026-08-13 16:06:39.992 | INFO | CTP | 交易服务器授权验证成功
+2026-08-13 16:06:40.042 | INFO | CTP | 交易服务器登录成功
+2026-08-13 16:06:40.631 | INFO | CTP | 结算信息确认成功
+2026-08-13 16:07:18.458 | INFO | CTP | 合约信息查询成功
+CThostFtdcUserApiImplBase::OnSessionDisconnected[00000126662E49E8][694616065][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[0000012666C71678][713293826][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[000001266666C248][985858051][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[00000126662E7308][1488650244][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[000001266691FD58][2064449541][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[0000012666355168][694616065][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[000001265FD91A88][713031682][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[000001265A7079A8][985858051][ 4097]
+CThostFtdcUserApiImplBase::OnSessionDisconnected[00000126662E75A8][1488846852][ 4097]
